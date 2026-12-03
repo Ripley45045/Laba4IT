@@ -2,11 +2,7 @@ package edu.course.lab04;
 
 import java.util.Objects;
 
-/**
- * Неизменяемый ключ задачи: код проекта + номер.
- *
- * Значимые поля (и для equals, и для hashCode): projectCode и number.
- */
+
 public final class IssueId {
     private final String projectCode;
     private final int number;
