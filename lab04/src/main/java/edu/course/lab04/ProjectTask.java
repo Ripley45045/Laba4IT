@@ -2,7 +2,7 @@ package edu.course.lab04;
 
 import java.util.Objects;
 
-/** Минимальная неизменяемая модель задачи — значение для {@link IssueRegistry}. */
+
 public final class ProjectTask {
     private final String title;
     private final int estimatedHours;
